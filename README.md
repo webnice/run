@@ -2,7 +2,6 @@
 
 ---
 [![GoDoc](https://godoc.org/github.com/webnice/run?status.svg)](https://godoc.org/github.com/webnice/run)
-[![Go Report Card](https://goreportcard.com/badge/github.com/webnice/run)](https://goreportcard.com/report/github.com/webnice/run)
 [![Coverage Status](https://coveralls.io/repos/github/webnice/run/badge.svg?branch=v1)](https://coveralls.io/github/webnice/run?branch=v1)
 
 ### run
