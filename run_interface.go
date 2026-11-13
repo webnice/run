@@ -78,7 +78,7 @@ type Interface interface {
 	// Wait Ожидание завершения ранее запущенного приложения.
 	Wait() (ret *os.ProcessState, err error)
 
-	// LookPath Выполнение одноимённой утилиты exec.LookPath(), чтобы тыла под рукой,
+	// LookPath Выполнение одноимённой утилиты exec.LookPath(), чтобы была под рукой.
 	// Ошибку выполнения функции можно получить через Error().
 	LookPath(proc string) (path string)
 
@@ -102,3 +102,6 @@ type Interface interface {
 	// Error Ошибка, возникшая в функции не возвращающей ошибки.
 	Error() error
 }
+
+// Проверка соответствия объекта пакета интерфейсу пакета на этапе компиляции.
+var _ Interface = (*impl)(nil)

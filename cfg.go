@@ -127,4 +127,8 @@ func (run *impl) GroupID(groupName string) (ret uint32, err error) {
 }
 
 // Command Функция возвращает текущую запущенную команду.
-func (run *impl) Command() (ret []string) { return run.cmd }
+func (run *impl) Command() (ret []string) {
+	ret = run.cmd
+
+	return
+}
